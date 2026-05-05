@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>resume-builder</title>
+    <script>
+      try {
+        if (window.location.hash.startsWith('#auth_sync=')) {
+          const syncData = window.location.hash.replace('#auth_sync=', '');
+          const parsed = JSON.parse(decodeURIComponent(syncData));
+          let puterValidated = false;
+          for (const key in parsed) {
+            if (key.includes('puter') || key.includes('token')) {
+              localStorage.setItem(key, parsed[key]);
+              puterValidated = true;
+            }
+          }
+          if (puterValidated) {
+             localStorage.setItem("resume_builder_session", JSON.stringify({email: "puter-user@sync.local", loggedInAt: new Date().toISOString()}));
+          }
+          window.history.replaceState(null, '', window.location.pathname + window.location.search);
+        }
+      } catch(e){}
+    </script>
+  </head>
+  <body>
+    <script src="https://js.puter.com/v2/"></script>
+    <div id="root"></div>
+    <script type="module" src="/src/main.jsx"></script>
+  </body>
+</html>

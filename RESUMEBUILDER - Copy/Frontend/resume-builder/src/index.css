@@ -1,0 +1,47 @@
+@import url('https://fonts.googleapis.com/css2?family=Urbanist:ital,wght@0,100..900;1,100..900&display=swap');
+@import "tailwindcss";
+
+body {
+  font-family: "Urbanist", sans-serif;
+}
+
+@page {
+  size: A4 portrait;
+  margin: 4mm;
+}
+
+.resume-print-page {
+  width: min(100%, 210mm);
+  margin: 0 auto;
+}
+
+.resume-section {
+  break-inside: avoid;
+  page-break-inside: avoid;
+}
+
+@media print {
+  * {
+    -webkit-print-color-adjust: exact !important;
+    print-color-adjust: exact !important;
+  }
+
+  html,
+  body {
+    background: #ffffff !important;
+  }
+
+  .resume-print-page {
+    width: 100% !important;
+    max-width: 100% !important;
+    min-height: auto !important;
+    box-shadow: none !important;
+    overflow: visible !important;
+  }
+
+  .resume-section {
+    margin-bottom: 10px !important;
+  }
+}
+
+
