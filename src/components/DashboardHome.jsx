@@ -9,11 +9,11 @@ const DashboardHome = () => {
     const syncHash = '#auth_sync=' + encodeURIComponent(JSON.stringify({...localStorage}));
     
     if (module === 'analyzer') {
-      window.location.href = 'http://localhost:5174/' + syncHash; 
+      window.location.href = 'https://hiremate-jhak.vercel.app/' + syncHash; 
     } else if (module === 'builder') {
-      window.location.href = 'http://localhost:5175/' + syncHash; 
+      window.location.href = 'https://hiremate-2ydg.vercel.app/' + syncHash; 
     } else if (module === 'interview') {
-      window.location.href = 'http://localhost:5176/' + syncHash; 
+      window.location.href = 'https://hiremate-5hlw.vercel.app/' + syncHash; 
     } else {
       navigate(module);
     }

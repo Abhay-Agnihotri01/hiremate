@@ -23,9 +23,9 @@ export default function Header() {
             <div className="flex items-center justify-center w-10 h-10 bg-white rounded-lg">
               <span className="text-blue-700 font-bold text-xl">RB</span>
             </div>
-            <Link to="/" className="text-xl font-bold hover:text-blue-100 transition">
-              Resume Builder
-            </Link>
+            <a href="https://hiremate-tau.vercel.app/" className="text-xl font-bold hover:text-blue-100 transition">
+              HireMate.AI Dashboard
+            </a>
           </div>
 
           {/* Navigation Links */}

@@ -3,9 +3,9 @@ import {Link} from "react-router";
 const Navbar = () => {
     return (
         <nav className="navbar">
-            <Link to="/">
+            <a href="https://hiremate-tau.vercel.app/">
                 <p className="text-2xl font-bold text-gradient">HireMate.AI</p>
-            </Link>
+            </a>
             <Link to="/upload" className="primary-button w-fit">
                 Upload Resume
             </Link>
